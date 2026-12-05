@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-austrostipa-scabra",
+      "url": "https://id.biodiversity.org.au/node/apni/2887715",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Austrostipa scabra"
+    },
+    {
+      "id": "gbif-austrostipa-scabra",
+      "url": "https://www.gbif.org/species/4104891",
+      "kind": "page",
+      "title": "GBIF - Austrostipa scabra (Lindl.) S.W.L.Jacobs & J.Everett"
+    },
+    {
+      "id": "ala-austrostipa-scabra",
+      "url": "https://bie.ala.org.au/search?q=Austrostipa+scabra",
+      "kind": "page",
+      "title": "ALA species page search - Austrostipa scabra"
+    },
+    {
+      "id": "vicflora-austrostipa-scabra",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Austrostipa+scabra",
+      "kind": "page",
+      "title": "VicFlora - Austrostipa scabra"
+    },
+    {
+      "id": "plantnet-austrostipa-scabra",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Austrostipa+scabra",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Austrostipa scabra"
+    },
+    {
+      "id": "austraits-austrostipa-scabra",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-austrostipa-scabra",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Austrostipa%20scabra%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
