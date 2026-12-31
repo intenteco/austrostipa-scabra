@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:austrostipa-scabra:> .
 
 qualia:austrostipa_scabra a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:austrostipa_scabra> , <did:q42:taxon:austrostipa-scabra> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:austrostipa_scabra> , <did:q42:taxon:austrostipa-scabra> ;
     dct:title "Austrostipa scabra (Lindl.) S.W.L.Jacobs & J.Everett (Rough Speargrass) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;

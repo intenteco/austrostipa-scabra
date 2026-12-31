@@ -16,7 +16,7 @@
 @prefix organ: <urn:qualia:taxon:austrostipa_scabra:organ:> .
 
 qualia:austrostipa_scabra a dwc:Taxon ;
-    owl:sameAs <did:q42:taxon:austrostipa_scabra> , <did:q42:taxon:austrostipa-scabra> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:austrostipa_scabra> , <did:q42:taxon:austrostipa-scabra> ;
     rdfs:label "Rough Speargrass"@en , "Austrostipa scabra (Lindl.) S.W.L.Jacobs & J.Everett"@la ;
     dwc:kingdom "Plantae" ;
     dwc:scientificName "Austrostipa scabra (Lindl.) S.W.L.Jacobs & J.Everett" ;
@@ -31,7 +31,7 @@ qualia:austrostipa_scabra a dwc:Taxon ;
     q42:morphologyStatus "registry-estimate-unverified" ;
     dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2887715> ;
     q42:alaMatch "Austrostipa scabra [species/exactMatch/None]" ;
-    owl:sameAs <https://www.gbif.org/species/4104891> ;
+    qualia:hasQualifiedIdentifier <https://www.gbif.org/species/4104891> ;
     q42:alaOccurrenceRecords "46539"^^xsd:integer ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "New South Wales" ; q42:count "31237"^^xsd:integer ] ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "Victoria" ; q42:count "7558"^^xsd:integer ] ;

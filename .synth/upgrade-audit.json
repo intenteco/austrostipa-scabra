@@ -1,7 +1,7 @@
 {
   "slug": "austrostipa-scabra",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\austrostipa-scabra",
+  "local_path": "<workspace>\eco-intent\\austrostipa-scabra",
   "target_github_repo": "https://github.com/intenteco/austrostipa-scabra",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",

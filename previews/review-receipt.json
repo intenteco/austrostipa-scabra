@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 304288,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\austrostipa-scabra-16g-20261120-225727-490-9769df\\austrostipa-scabra.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/austrostipa-scabra-16g-20261120-225727-490-9769df/austrostipa-scabra.10d",
     "sha256": "d59d959eca6a51ee41921e606e57e0571ead9c7f1c28f3ce190b9a6e429c4356"
   },
   "textures": {
