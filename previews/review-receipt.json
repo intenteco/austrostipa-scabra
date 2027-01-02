@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 618688,
-    "path": "\\\\?\\C:\\github\\eco-intent\\austrostipa-scabra\\dist\\austrostipa-scabra-pbr.10d",
+    "path": "austrostipa-scabra/dist/austrostipa-scabra-pbr.10d",
     "sha256": "d95e94b35fb301d302360245a28e57b96672a209a0d599427627dd735ff23574"
   },
   "textures": {
     "asset_key": "outputs/austrostipa-scabra-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\austrostipa-scabra\\dist\\austrostipa-scabra.hmc",
+    "hmc_path": "austrostipa-scabra/dist/austrostipa-scabra.hmc",
     "hmc_sha256": "bc5df774dbf192be686277565d276da86cc13ac0e03ddaafff1d4231de138fb5",
     "requested": 0,
     "resident": 0
